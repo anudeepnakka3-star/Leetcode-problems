@@ -6,16 +6,12 @@
 #         self.right = right
 class Solution:
     def rangeSumBST(self, root: TreeNode | None, low: int, high: int) -> int:
-        res=[]
-        def inorder(node):
-            if node is None:
-                return 
-            inorder(node.left)
-            res.append(node.val)
-            inorder(node.right)
-        inorder(root)
-        ans=0
-        for i in  res:
-            if i>=low and i<=high :
-                ans+=i
-        return ans
+        if root is None:
+            return 0
+        if root.val<low:
+            return self.rangeSumBST(root.right,low,high)
+        if root.val>high:
+            return self.rangeSumBST(root.left,low,high)
+        return (
+            root.val+self.rangeSumBST(root.right,low,high)+self.rangeSumBST(root.left,low,high)
+        )
