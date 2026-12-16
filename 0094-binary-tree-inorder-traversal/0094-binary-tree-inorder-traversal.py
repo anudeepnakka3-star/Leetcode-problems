@@ -6,18 +6,12 @@
 #         self.right = right
 class Solution:
     def inorderTraversal(self, root: TreeNode | None) -> list[int]:
-        stack=[]
-        result=[]
-        node=root
-        while True:
-            if node is not None:
-                stack.append(node)
-                node=node.left
-            else:
-                if len(stack)==0:
-                    break
-                node=stack.pop()
-                result.append(node.val)
-                node=node.right
-        return result
-            
+        inorder=[]
+        def solve(node):
+            if node is None:
+                return 
+            solve(node.left)
+            inorder.append(node.val)
+            solve(node.right)
+        solve(root)
+        return inorder
