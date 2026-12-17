@@ -4,7 +4,7 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def oddEvenList(self, head: Optional[ListNode]) -> Optional[ListNode]:
+    def oddEvenList(self, head: ListNode | None) -> ListNode | None:
         if head is None or head.next is None:
             return head
         odd=head
@@ -17,7 +17,3 @@ class Solution:
             even=even.next
         odd.next=even_head
         return head
-            
-            
-
-        
