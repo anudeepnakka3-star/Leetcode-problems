@@ -1,13 +1,13 @@
 class Solution:
     def subsets(self, nums: list[int]) -> list[list[int]]:
-        n=len(nums)
-        tot_subsets=1<<n
         result=[]
-        for num in range(0,tot_subsets):
-            lst=[]
-            for i in range(0,n):
-                if num&(1<<i)!=0:
-                    lst.append(nums[i])
-            result.append(lst)
+        def solve(idx,subset):
+            if idx>=len(nums):
+                result.append(subset.copy())
+                return
+            subset.append(nums[idx])
+            solve(idx+1,subset)
+            subset.pop()
+            solve(idx+1,subset)
+        solve(0,[])
         return result
-        
