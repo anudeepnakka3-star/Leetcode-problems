@@ -300,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0053-maximum-subarray) |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0151-reverse-words-in-a-string) |
 | [0187-repeated-dna-sequences](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0242-valid-anagram) |
@@ -577,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -670,6 +673,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0090-subsets-ii) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
