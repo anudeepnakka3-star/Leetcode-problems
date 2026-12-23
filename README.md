@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0055-jump-game) |
@@ -682,6 +683,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0039-combination-sum) |
+| [0051-n-queens](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0216-combination-sum-iii) |
@@ -926,4 +928,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1025-divisor-game](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1025-divisor-game) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
