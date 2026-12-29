@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0976-largest-perimeter-triangle](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0976-largest-perimeter-triangle) |
 | [1025-divisor-game](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1025-divisor-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1352-product-of-the-last-k-numbers) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0918-maximum-sum-circular-subarray) |
+| [0976-largest-perimeter-triangle](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0976-largest-perimeter-triangle) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1019-next-greater-node-in-linked-list) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0912-sort-an-array) |
+| [0976-largest-perimeter-triangle](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0976-largest-perimeter-triangle) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1288-remove-covered-intervals](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1288-remove-covered-intervals) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
@@ -490,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0976-largest-perimeter-triangle](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0976-largest-perimeter-triangle) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1903-largest-odd-number-in-string](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
@@ -642,6 +646,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0976-largest-perimeter-triangle) |
 ## Sliding Window
 |  |
 | ------- |
@@ -961,4 +966,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0051-n-queens) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
