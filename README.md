@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3254-find-the-power-of-k-size-subarrays-i](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
+| [3255-find-the-power-of-k-size-subarrays-ii](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3255-find-the-power-of-k-size-subarrays-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3364-minimum-positive-sum-subarray) |
 | [3483-unique-3-digit-even-numbers](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3483-unique-3-digit-even-numbers) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -679,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3254-find-the-power-of-k-size-subarrays-i](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
+| [3255-find-the-power-of-k-size-subarrays-ii](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3255-find-the-power-of-k-size-subarrays-ii) |
 | [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 | [3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3306-count-of-substrings-containing-every-vowel-and-k-consonants-ii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/3364-minimum-positive-sum-subarray) |
