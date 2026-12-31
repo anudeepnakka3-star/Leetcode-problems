@@ -982,4 +982,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/0976-largest-perimeter-triangle) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/anudeepnakka3-star/Leetcode-problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
