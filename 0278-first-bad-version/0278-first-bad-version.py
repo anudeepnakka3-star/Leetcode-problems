@@ -3,7 +3,7 @@
 
 class Solution:
     def firstBadVersion(self, n: int) -> int:
-        l=0
+        l=1
         r=n
         ans=-1
         while l<=r:
@@ -14,6 +14,3 @@ class Solution:
             else:
                 l=mid+1
         return ans
-                
-                
-        
