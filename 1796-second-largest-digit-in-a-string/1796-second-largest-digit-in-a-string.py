@@ -1,11 +1,14 @@
 class Solution:
     def secondHighest(self, s: str) -> int:
         numbers="0123456789"
-        nums=set()
+        largest=-1
+        second=-1
         for ch in s:
             if ch in numbers:
-                nums.add(int(ch))
-        if len(nums)<2:
-            return -1
-        sorted_nums=sorted(list(nums),reverse=True)
-        return sorted_nums[1]
+                num=int(ch)
+                if num>largest:
+                    second=largest
+                    largest=num
+                elif largest>num>second:
+                    second=num
+        return second
